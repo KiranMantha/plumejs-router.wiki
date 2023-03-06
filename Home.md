@@ -1,0 +1,1 @@
+Plumejs router is a scoped package that enables routing for PlumeJS applications. It uses hash-based Routing. It uses dynamic imports to chunk out route specific logic which reduces main bundle size significantly.
